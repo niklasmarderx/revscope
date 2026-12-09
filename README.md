@@ -8,6 +8,13 @@ AI-assisted function naming — instead of the Swing desktop app.
 [![CI](https://github.com/niklasmarderx/revscope/actions/workflows/ci.yml/badge.svg)](https://github.com/niklasmarderx/revscope/actions/workflows/ci.yml)
 [![License: MIT OR Apache-2.0](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue.svg)](#license)
 
+> **Try it in 30 seconds** — no Ghidra install needed:
+> ```sh
+> docker run -p 8080:8080 ghcr.io/niklasmarderx/revscope:latest
+> # Open http://localhost:8080, upload any binary
+> ```
+> The built-in sample backend generates realistic analysis data out of the box.
+
 ## Features
 
 - **Upload & analyse** any binary through the web UI or the REST API.
