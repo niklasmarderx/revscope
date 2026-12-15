@@ -18,6 +18,7 @@
   <button [class.active]="tab === 'strings'" (click)="setTab('strings')">Strings</button>
   <button [class.active]="tab === 'imports'" (click)="setTab('imports')">Imports</button>
   <button [class.active]="tab === 'graph'" (click)="setTab('graph')">Call graph</button>
+  <button [class.active]="tab === 'ai-tools'" (click)="setTab('ai-tools')">✦ AI Tools</button>
 </nav>
 
 <div *ngIf="detail">
@@ -91,5 +92,10 @@
   <section *ngIf="tab === 'graph'">
     <p class="muted">Nodes are functions; edges are calls. Drag to explore.</p>
     <div #graphContainer class="graph"></div>
+  </section>
+
+  <!-- AI Tools via MCP -->
+  <section *ngIf="tab === 'ai-tools'">
+    <app-mcp-panel [context]="mcpContext()"></app-mcp-panel>
   </section>
 </div>

@@ -9,13 +9,14 @@ import {
   FunctionExplanation,
   FunctionSummary,
 } from '../models';
+import { McpPanelComponent } from '../mcp-panel/mcp-panel.component';
 
-type Tab = 'functions' | 'strings' | 'imports' | 'graph';
+type Tab = 'functions' | 'strings' | 'imports' | 'graph' | 'ai-tools';
 
 @Component({
   selector: 'app-analysis-detail',
   standalone: true,
-  imports: [CommonModule, RouterLink],
+  imports: [CommonModule, RouterLink, McpPanelComponent],
   templateUrl: './analysis-detail.component.html',
   styleUrl: './analysis-detail.component.css',
 })
@@ -88,6 +89,17 @@ export class AnalysisDetailComponent implements OnInit {
         this.explaining = false;
       },
     });
+  }
+
+  mcpContext(): Record<string, unknown> {
+    if (!this.detail) return {};
+    return {
+      fileName: this.detail.summary.fileName,
+      arch: this.detail.summary.arch,
+      functionCount: this.detail.summary.functionCount,
+      selectedFunction: this.selected?.signature ?? null,
+      selectedCode: this.selected?.code ?? null,
+    };
   }
 
   private renderGraph(): void {
