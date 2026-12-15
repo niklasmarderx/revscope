@@ -9,7 +9,7 @@ export const appConfig: ApplicationConfig = {
     provideRouter(routes),
     provideHttpClient(),
     provideMcpClient({
-      serverUrl: 'http://localhost:3001/mcp',
+      serverUrl: 'http://localhost:8080/mcp',
       transport: 'streamable-http',
       autoConnect: false,
     }),

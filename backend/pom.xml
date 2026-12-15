@@ -85,6 +85,10 @@
 			<plugin>
 				<groupId>org.springframework.boot</groupId>
 				<artifactId>spring-boot-maven-plugin</artifactId>
+				<configuration>
+					<mainClass>dev.niklasmarder.revscope.RevscopeBackendApplication</mainClass>
+					<jvmArguments>-Dspring.classformat.ignore=true</jvmArguments>
+				</configuration>
 			</plugin>
 		</plugins>
 	</build>
