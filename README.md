@@ -8,6 +8,8 @@ AI-assisted function naming — instead of the Swing desktop app.
 [![CI](https://github.com/niklasmarderx/revscope/actions/workflows/ci.yml/badge.svg)](https://github.com/niklasmarderx/revscope/actions/workflows/ci.yml)
 [![License: MIT OR Apache-2.0](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue.svg)](#license)
 
+![revscope: function explorer with decompiled C](docs/screenshot.png)
+
 > **Try it in 30 seconds** — no Ghidra install needed:
 > ```sh
 > docker run -p 8080:8080 ghcr.io/niklasmarderx/revscope:latest
